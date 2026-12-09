@@ -1,0 +1,8 @@
+{
+  "name": "Nightline",
+  "description": "Deep-cut playlist curator matching your listening vibe and favorite artists with rarely or never played tracks for steady focus and late-night drives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
